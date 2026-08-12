@@ -1,4 +1,5 @@
-# Hand Gesture Detection Projects
+# Mastero
+
 
 This project is a collection of MediaPipe-based hand gesture demos built in a Jupyter notebook. It uses computer vision and real-time hand landmark detection to recognize finger positions and trigger actions such as finger counting, mouse control, and system volume control.
 
